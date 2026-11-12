@@ -10,7 +10,7 @@
   },
   {
     "region": "Central-West Region",
-    "period": "Vehicle locations for December 10, 2026 - February 28, 2027",
+    "period": "Vehicle locations for January 11, 2027 - February 09, 2027",
     "subdivisions": [
       "Federal District"
     ],
@@ -18,7 +18,7 @@
   },
   {
     "region": "Central-West Region",
-    "period": "Vehicle locations for January 01, 2027 - February 28, 2027",
+    "period": "Vehicle locations for April 13, 2027 - April 26, 2027",
     "subdivisions": [
       "Goiás"
     ],
@@ -50,6 +50,22 @@
       "Maranhão"
     ],
     "type": "backpack"
+  },
+  {
+    "region": "Northeast Region",
+    "period": "Vehicle locations for May 17, 2027 - June 21, 2027",
+    "subdivisions": [
+      "Bahia"
+    ],
+    "type": "vehicle"
+  },
+  {
+    "region": "Northeast Region",
+    "period": "Vehicle locations for May 17, 2027 - June 21, 2027",
+    "subdivisions": [
+      "Bahia"
+    ],
+    "type": "vehicle"
   },
   {
     "region": "Southeast Region",
@@ -94,7 +110,7 @@
   },
   {
     "region": "Southeast Region",
-    "period": "Vehicle locations for November 30, 2026 - March 31, 2027",
+    "period": "Vehicle locations for January 11, 2027 - April 09, 2027",
     "subdivisions": [
       "São Paulo"
     ],
@@ -102,7 +118,7 @@
   },
   {
     "region": "Southeast Region",
-    "period": "Vehicle locations for January 15, 2027 - March 31, 2027",
+    "period": "Vehicle locations for February 10, 2027 - March 29, 2027",
     "subdivisions": [
       "Minas Gerais"
     ],
@@ -110,9 +126,17 @@
   },
   {
     "region": "Southeast Region",
-    "period": "Vehicle locations for February 15, 2027 - April 30, 2027",
+    "period": "Vehicle locations for March 31, 2027 - April 23, 2027",
     "subdivisions": [
       "Rio de Janeiro"
+    ],
+    "type": "vehicle"
+  },
+  {
+    "region": "Southeast Region",
+    "period": "Vehicle locations for April 27, 2027 - May 10, 2027",
+    "subdivisions": [
+      "Espírito Santo"
     ],
     "type": "vehicle"
   },
@@ -124,5 +148,21 @@
       "Rio Grande do Sul"
     ],
     "type": "backpack"
+  },
+  {
+    "region": "Southern Region",
+    "period": "Vehicle locations for April 28, 2027 - June 04, 2027",
+    "subdivisions": [
+      "Paraná"
+    ],
+    "type": "vehicle"
+  },
+  {
+    "region": "Southern Region",
+    "period": "Vehicle locations for April 28, 2027 - June 04, 2027",
+    "subdivisions": [
+      "Paraná"
+    ],
+    "type": "vehicle"
   }
 ]
