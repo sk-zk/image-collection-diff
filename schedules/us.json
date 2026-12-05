@@ -1,23 +1,7 @@
 [
   {
     "region": "Alabama",
-    "period": "Pedestrian (backpack) locations for April 15, 2026 - April 16, 2026",
-    "subdivisions": [
-      "Mobile County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Alabama",
-    "period": "Pedestrian (backpack) locations for September 15, 2026 - September 17, 2026",
-    "subdivisions": [
-      "Madison County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Alabama",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Autauga County",
       "Baldwin County",
@@ -90,16 +74,18 @@
     "type": "vehicle"
   },
   {
-    "region": "Arizona",
-    "period": "Pedestrian (backpack) locations for May 28, 2026 - June 01, 2026",
+    "region": "Alaska",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
-      "Pinal County"
+      "Anchorage Municipality",
+      "Fairbanks North Star Borough",
+      "Juneau City and Borough"
     ],
-    "type": "backpack"
+    "type": "vehicle"
   },
   {
     "region": "Arizona",
-    "period": "Pedestrian (backpack) locations for June 10, 2026 - June 23, 2026",
+    "period": "Pedestrian (backpack) locations for June 10, 2027 - June 23, 2027",
     "subdivisions": [
       "Maricopa County"
     ],
@@ -107,7 +93,7 @@
   },
   {
     "region": "Arizona",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Apache County",
       "Cochise County",
@@ -129,23 +115,7 @@
   },
   {
     "region": "Arkansas",
-    "period": "Pedestrian (backpack) locations for April 09, 2026 - April 30, 2026",
-    "subdivisions": [
-      "Washington County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Arkansas",
-    "period": "Pedestrian (backpack) locations for June 03, 2026 - June 20, 2026",
-    "subdivisions": [
-      "Pulaski County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Arkansas",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Arkansas County",
       "Ashley County",
@@ -227,111 +197,87 @@
   },
   {
     "region": "California",
-    "period": "Pedestrian (backpack) locations for March 23, 2026 - April 04, 2026",
+    "period": "Pedestrian (backpack) locations for January 01, 2027 - December 31, 2027",
     "subdivisions": [
-      "Sacramento County"
+      "Alameda County",
+      "Alpine County",
+      "Amador County",
+      "Butte County",
+      "Calaveras County",
+      "Colusa County",
+      "Contra Costa County",
+      "Del Norte County",
+      "El Dorado County",
+      "Fresno County",
+      "Glenn County",
+      "Humboldt County",
+      "Imperial County",
+      "Inyo County",
+      "Kern County",
+      "Kings County",
+      "Lake County",
+      "Lassen County",
+      "Los Angeles County",
+      "Madera County",
+      "Marin County",
+      "Mariposa County",
+      "Mendocino County",
+      "Merced County",
+      "Modoc County",
+      "Mono County",
+      "Monterey County",
+      "Napa County",
+      "Nevada County",
+      "Orange County",
+      "Placer County",
+      "Plumas County",
+      "Riverside County",
+      "Sacramento County",
+      "San Benito County",
+      "San Bernardino County",
+      "San Diego County",
+      "San Francisco County",
+      "San Joaquin County",
+      "San Luis Obispo County",
+      "San Mateo County",
+      "Santa Barbara County",
+      "Santa Clara County",
+      "Santa Cruz County",
+      "Shasta County",
+      "Sierra County",
+      "Siskiyou County",
+      "Solano County",
+      "Sonoma County",
+      "Stanislaus County",
+      "Sutter County",
+      "Tehama County",
+      "Trinity County",
+      "Tulare County",
+      "Tuolumne County",
+      "Ventura County",
+      "Yolo County",
+      "Yuba County"
     ],
     "type": "backpack"
   },
   {
     "region": "California",
-    "period": "Pedestrian (backpack) locations for March 30, 2026 - April 07, 2026",
+    "period": "Transit (iPhone/iPad) locations for January 01, 2027 - December 31, 2027",
     "subdivisions": [
-      "Napa County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for March 31, 2026 - April 08, 2026",
-    "subdivisions": [
-      "Contra Costa County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for April 02, 2026 - April 13, 2026",
-    "subdivisions": [
-      "Alameda County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for April 07, 2026 - April 27, 2026",
-    "subdivisions": [
-      "San Francisco County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for April 21, 2026 - April 29, 2026",
-    "subdivisions": [
-      "Fresno County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for May 22, 2026 - June 24, 2026",
-    "subdivisions": [
-      "Riverside County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for May 27, 2026 - June 22, 2026",
-    "subdivisions": [
-      "San Diego County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for June 20, 2026 - June 29, 2026",
-    "subdivisions": [
-      "Los Angeles County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for June 30, 2026 - July 02, 2026",
-    "subdivisions": [
-      "San Bernardino County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for July 06, 2026 - July 07, 2026",
-    "subdivisions": [
-      "Glenn County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Pedestrian (backpack) locations for July 08, 2026 - July 10, 2026",
-    "subdivisions": [
-      "San Joaquin County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "California",
-    "period": "Transit (iPhone/iPad) locations for May 01, 2026 - May 19, 2026",
-    "subdivisions": [
-      "Los Angeles County"
+      "Kern County",
+      "Los Angeles County",
+      "Orange County",
+      "Riverside County",
+      "San Bernardino County",
+      "San Luis Obispo County",
+      "Santa Barbara County",
+      "Ventura County"
     ],
     "type": "ipad"
   },
   {
     "region": "California",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Alameda County",
       "Alpine County",
@@ -396,23 +342,16 @@
   },
   {
     "region": "Colorado",
-    "period": "Pedestrian (backpack) locations for June 10, 2026 - June 25, 2026",
+    "period": "Pedestrian (backpack) locations for June 10, 2027 - June 25, 2027",
     "subdivisions": [
+      "Boulder County",
       "Denver County"
     ],
     "type": "backpack"
   },
   {
     "region": "Colorado",
-    "period": "Pedestrian (backpack) locations for July 13, 2026 - July 20, 2026",
-    "subdivisions": [
-      "Larimer County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Colorado",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Alamosa County",
@@ -484,15 +423,16 @@
   },
   {
     "region": "Connecticut",
-    "period": "Pedestrian (backpack) locations for May 20, 2026 - May 30, 2026",
+    "period": "Pedestrian (backpack) locations for May 20, 2027 - May 30, 2027",
     "subdivisions": [
-      "New Haven County"
+      "Fairfield County",
+      "Hartford County"
     ],
     "type": "backpack"
   },
   {
     "region": "Connecticut",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Fairfield County",
       "Hartford County",
@@ -507,7 +447,7 @@
   },
   {
     "region": "Delaware",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Kent County",
       "New Castle County",
@@ -517,7 +457,7 @@
   },
   {
     "region": "District of Columbia",
-    "period": "Pedestrian (backpack) locations for May 01, 2026 - May 10, 2026",
+    "period": "Pedestrian (backpack) locations for May 01, 2027 - May 10, 2027",
     "subdivisions": [
       "Washington, D.C"
     ],
@@ -525,15 +465,7 @@
   },
   {
     "region": "District of Columbia",
-    "period": "Transit (iPhone/iPad) locations for May 20, 2026 - May 29, 2026",
-    "subdivisions": [
-      "Washington, D.C"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "District of Columbia",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Washington, D.C"
     ],
@@ -541,7 +473,7 @@
   },
   {
     "region": "Florida",
-    "period": "Pedestrian (backpack) locations for March 23, 2026 - April 07, 2026",
+    "period": "Pedestrian (backpack) locations for March 23, 2027 - April 07, 2027",
     "subdivisions": [
       "Miami-Dade County"
     ],
@@ -549,7 +481,7 @@
   },
   {
     "region": "Florida",
-    "period": "Pedestrian (backpack) locations for April 01, 2026 - April 14, 2026",
+    "period": "Pedestrian (backpack) locations for April 10, 2027 - April 20, 2027",
     "subdivisions": [
       "Hillsborough County"
     ],
@@ -557,39 +489,15 @@
   },
   {
     "region": "Florida",
-    "period": "Pedestrian (backpack) locations for April 08, 2026 - April 21, 2026",
+    "period": "Pedestrian (backpack) locations for April 13, 2027 - April 20, 2027",
     "subdivisions": [
-      "Orange County"
+      "Duval County"
     ],
     "type": "backpack"
   },
   {
     "region": "Florida",
-    "period": "Pedestrian (backpack) locations for April 13, 2026 - April 20, 2026",
-    "subdivisions": [
-      "Escambia County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Florida",
-    "period": "Transit (iPhone/iPad) locations for April 07, 2026 - April 20, 2026",
-    "subdivisions": [
-      "Escambia County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Florida",
-    "period": "Transit (iPhone/iPad) locations for May 28, 2026 - June 06, 2026",
-    "subdivisions": [
-      "Miami-Dade County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Florida",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Alachua County",
       "Baker County",
@@ -663,47 +571,16 @@
   },
   {
     "region": "Georgia",
-    "period": "Pedestrian (backpack) locations for March 23, 2026 - April 10, 2026",
+    "period": "Pedestrian (backpack) locations for March 23, 2027 - April 10, 2027",
     "subdivisions": [
+      "Chatham County",
       "Fulton County"
     ],
     "type": "backpack"
   },
   {
     "region": "Georgia",
-    "period": "Pedestrian (backpack) locations for April 10, 2026 - April 15, 2026",
-    "subdivisions": [
-      "Chatham County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Georgia",
-    "period": "Pedestrian (backpack) locations for April 14, 2026 - April 20, 2026",
-    "subdivisions": [
-      "Richmond County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Georgia",
-    "period": "Transit (iPhone/iPad) locations for April 03, 2026 - April 20, 2026",
-    "subdivisions": [
-      "Richmond County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Georgia",
-    "period": "Transit (iPhone/iPad) locations for May 26, 2026 - June 04, 2026",
-    "subdivisions": [
-      "Fulton County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Georgia",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Appling County",
       "Atkinson County",
@@ -869,7 +746,7 @@
   },
   {
     "region": "Hawaii",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Hawaii County",
       "Honolulu County",
@@ -881,7 +758,7 @@
   },
   {
     "region": "Idaho",
-    "period": "Pedestrian (backpack) locations for June 22, 2026 - June 30, 2026",
+    "period": "Pedestrian (backpack) locations for June 22, 2027 - June 30, 2027",
     "subdivisions": [
       "Ada County"
     ],
@@ -889,7 +766,7 @@
   },
   {
     "region": "Idaho",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Ada County",
       "Adams County",
@@ -940,7 +817,7 @@
   },
   {
     "region": "Illinois",
-    "period": "Pedestrian (backpack) locations for May 22, 2026 - June 15, 2026",
+    "period": "Pedestrian (backpack) locations for May 22, 2027 - June 15, 2027",
     "subdivisions": [
       "Cook County"
     ],
@@ -948,31 +825,7 @@
   },
   {
     "region": "Illinois",
-    "period": "Pedestrian (backpack) locations for June 01, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Jackson County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Illinois",
-    "period": "Pedestrian (backpack) locations for June 16, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Winnebago County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Illinois",
-    "period": "Pedestrian (backpack) locations for June 24, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Peoria County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Illinois",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Alexander County",
@@ -1081,23 +934,7 @@
   },
   {
     "region": "Indiana",
-    "period": "Pedestrian (backpack) locations for June 18, 2026 - June 30, 2026",
-    "subdivisions": [
-      "St. Joseph County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Indiana",
-    "period": "Pedestrian (backpack) locations for June 23, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Allen County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Indiana",
-    "period": "Pedestrian (backpack) locations for July 08, 2026 - July 20, 2026",
+    "period": "Pedestrian (backpack) locations for July 08, 2027 - July 20, 2027",
     "subdivisions": [
       "Marion County"
     ],
@@ -1105,15 +942,7 @@
   },
   {
     "region": "Indiana",
-    "period": "Pedestrian (backpack) locations for August 06, 2026 - August 30, 2026",
-    "subdivisions": [
-      "Vanderburgh County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Indiana",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Allen County",
@@ -1212,31 +1041,7 @@
   },
   {
     "region": "Iowa",
-    "period": "Pedestrian (backpack) locations for June 17, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Scott County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Iowa",
-    "period": "Pedestrian (backpack) locations for June 22, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Linn County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Iowa",
-    "period": "Pedestrian (backpack) locations for June 26, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Polk County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Iowa",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adair County",
       "Adams County",
@@ -1342,15 +1147,7 @@
   },
   {
     "region": "Kansas",
-    "period": "Pedestrian (backpack) locations for June 05, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Wichita County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Kansas",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Allen County",
       "Anderson County",
@@ -1462,15 +1259,7 @@
   },
   {
     "region": "Kentucky",
-    "period": "Pedestrian (backpack) locations for August 10, 2026 - August 30, 2026",
-    "subdivisions": [
-      "Fayette County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Kentucky",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adair County",
       "Allen County",
@@ -1597,7 +1386,7 @@
   },
   {
     "region": "Louisiana",
-    "period": "Pedestrian (backpack) locations for April 15, 2026 - April 24, 2026",
+    "period": "Pedestrian (backpack) locations for April 15, 2027 - April 24, 2027",
     "subdivisions": [
       "New Orleans"
     ],
@@ -1605,7 +1394,7 @@
   },
   {
     "region": "Louisiana",
-    "period": "Pedestrian (backpack) locations for April 20, 2026 - April 28, 2026",
+    "period": "Pedestrian (backpack) locations for April 20, 2027 - April 28, 2027",
     "subdivisions": [
       "East Baton Rouge Parish"
     ],
@@ -1613,7 +1402,7 @@
   },
   {
     "region": "Louisiana",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Acadia Parish",
       "Allen Parish",
@@ -1684,7 +1473,7 @@
   },
   {
     "region": "Maine",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Androscoggin County",
       "Aroostook County",
@@ -1707,7 +1496,7 @@
   },
   {
     "region": "Maryland",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Allegany County",
       "Anne Arundel County",
@@ -1738,7 +1527,7 @@
   },
   {
     "region": "Massachusetts",
-    "period": "Pedestrian (backpack) locations for May 15, 2026 - May 29, 2026",
+    "period": "Pedestrian (backpack) locations for May 15, 2027 - May 29, 2027",
     "subdivisions": [
       "Suffolk County"
     ],
@@ -1746,15 +1535,7 @@
   },
   {
     "region": "Massachusetts",
-    "period": "Transit (iPhone/iPad) locations for April 29, 2026 - May 12, 2026",
-    "subdivisions": [
-      "Suffolk County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Massachusetts",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Barnstable County",
       "Berkshire County",
@@ -1775,7 +1556,7 @@
   },
   {
     "region": "Michigan",
-    "period": "Pedestrian (backpack) locations for June 09, 2026 - June 23, 2026",
+    "period": "Pedestrian (backpack) locations for June 09, 2027 - June 23, 2027",
     "subdivisions": [
       "Wayne County"
     ],
@@ -1783,15 +1564,7 @@
   },
   {
     "region": "Michigan",
-    "period": "Pedestrian (backpack) locations for June 25, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Ingham County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Michigan",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Alcona County",
       "Alger County",
@@ -1881,7 +1654,7 @@
   },
   {
     "region": "Minnesota",
-    "period": "Pedestrian (backpack) locations for May 26, 2026 - June 12, 2026",
+    "period": "Pedestrian (backpack) locations for May 26, 2027 - June 12, 2027",
     "subdivisions": [
       "Hennepin County"
     ],
@@ -1889,7 +1662,7 @@
   },
   {
     "region": "Minnesota",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Aitkin County",
       "Anoka County",
@@ -1983,15 +1756,7 @@
   },
   {
     "region": "Mississippi",
-    "period": "Pedestrian (backpack) locations for June 01, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Hinds County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Mississippi",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Alcorn County",
@@ -2080,16 +1845,15 @@
   },
   {
     "region": "Missouri",
-    "period": "Pedestrian (backpack) locations for July 14, 2026 - July 27, 2026",
+    "period": "Pedestrian (backpack) locations for June 01, 2027 - June 30, 2027",
     "subdivisions": [
-      "St. Louis",
-      "St. Louis County"
+      "Jackson County"
     ],
     "type": "backpack"
   },
   {
     "region": "Missouri",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adair County",
       "Andrew County",
@@ -2211,7 +1975,7 @@
   },
   {
     "region": "Montana",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Beaverhead County",
       "Big Horn County",
@@ -2274,23 +2038,7 @@
   },
   {
     "region": "Nebraska",
-    "period": "Pedestrian (backpack) locations for June 08, 2026 - June 16, 2026",
-    "subdivisions": [
-      "Douglas County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Nebraska",
-    "period": "Pedestrian (backpack) locations for July 02, 2026 - July 30, 2026",
-    "subdivisions": [
-      "Lancaster County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Nebraska",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Antelope County",
@@ -2390,7 +2138,7 @@
   },
   {
     "region": "Nevada",
-    "period": "Pedestrian (backpack) locations for May 17, 2026 - June 01, 2026",
+    "period": "Pedestrian (backpack) locations for May 17, 2027 - June 01, 2027",
     "subdivisions": [
       "Clark County"
     ],
@@ -2398,15 +2146,7 @@
   },
   {
     "region": "Nevada",
-    "period": "Pedestrian (backpack) locations for July 13, 2026 - July 15, 2026",
-    "subdivisions": [
-      "Washoe County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Nevada",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Carson City",
       "Churchill County",
@@ -2430,7 +2170,7 @@
   },
   {
     "region": "New Hampshire",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Belknap County",
       "Carroll County",
@@ -2447,7 +2187,15 @@
   },
   {
     "region": "New Jersey",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Pedestrian (backpack) locations for August 01, 2027 - August 29, 2027",
+    "subdivisions": [
+      "Atlantic County"
+    ],
+    "type": "backpack"
+  },
+  {
+    "region": "New Jersey",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Atlantic County",
       "Bergen County",
@@ -2475,7 +2223,7 @@
   },
   {
     "region": "New Mexico",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Bernalillo County",
       "Catron County",
@@ -2515,19 +2263,21 @@
   },
   {
     "region": "New York",
-    "period": "Pedestrian (backpack) locations for April 30, 2026 - May 21, 2026",
+    "period": "Pedestrian (backpack) locations for April 30, 2027 - May 21, 2027",
     "subdivisions": [
       "Bronx County",
       "Kings County",
+      "Nassau County",
       "New York County",
       "Queens County",
-      "Richmond County"
+      "Richmond County",
+      "Suffolk County"
     ],
     "type": "backpack"
   },
   {
     "region": "New York",
-    "period": "Pedestrian (backpack) locations for May 26, 2026 - May 30, 2026",
+    "period": "Pedestrian (backpack) locations for May 26, 2027 - May 30, 2027",
     "subdivisions": [
       "Onondaga County"
     ],
@@ -2535,7 +2285,7 @@
   },
   {
     "region": "New York",
-    "period": "Transit (iPhone/iPad) locations for April 13, 2026 - May 05, 2026",
+    "period": "Transit (iPhone/iPad) locations for April 13, 2027 - May 05, 2027",
     "subdivisions": [
       "Bronx County",
       "Kings County",
@@ -2547,7 +2297,7 @@
   },
   {
     "region": "New York",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Albany County",
       "Allegany County",
@@ -2616,7 +2366,7 @@
   },
   {
     "region": "North Carolina",
-    "period": "Pedestrian (backpack) locations for April 06, 2026 - April 16, 2026",
+    "period": "Pedestrian (backpack) locations for April 06, 2027 - April 16, 2027",
     "subdivisions": [
       "Durham County",
       "Wake County"
@@ -2625,31 +2375,7 @@
   },
   {
     "region": "North Carolina",
-    "period": "Pedestrian (backpack) locations for April 10, 2026 - April 23, 2026",
-    "subdivisions": [
-      "Mecklenburg County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "North Carolina",
-    "period": "Pedestrian (backpack) locations for April 16, 2026 - April 24, 2026",
-    "subdivisions": [
-      "Forsyth County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "North Carolina",
-    "period": "Pedestrian (backpack) locations for April 20, 2026 - April 30, 2026",
-    "subdivisions": [
-      "Guilford County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "North Carolina",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Alamance County",
       "Alexander County",
@@ -2756,7 +2482,7 @@
   },
   {
     "region": "North Dakota",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Barnes County",
@@ -2816,7 +2542,7 @@
   },
   {
     "region": "Ohio",
-    "period": "Pedestrian (backpack) locations for June 17, 2026 - July 01, 2026",
+    "period": "Pedestrian (backpack) locations for June 17, 2027 - July 01, 2027",
     "subdivisions": [
       "Cuyahoga County"
     ],
@@ -2824,7 +2550,7 @@
   },
   {
     "region": "Ohio",
-    "period": "Pedestrian (backpack) locations for June 25, 2026 - July 07, 2026",
+    "period": "Pedestrian (backpack) locations for June 25, 2027 - July 07, 2027",
     "subdivisions": [
       "Franklin County"
     ],
@@ -2832,7 +2558,7 @@
   },
   {
     "region": "Ohio",
-    "period": "Pedestrian (backpack) locations for July 01, 2026 - July 14, 2026",
+    "period": "Pedestrian (backpack) locations for July 01, 2027 - July 14, 2027",
     "subdivisions": [
       "Hamilton County"
     ],
@@ -2840,23 +2566,7 @@
   },
   {
     "region": "Ohio",
-    "period": "Pedestrian (backpack) locations for July 06, 2026 - July 30, 2026",
-    "subdivisions": [
-      "Lucas County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Ohio",
-    "period": "Pedestrian (backpack) locations for July 13, 2026 - July 14, 2026",
-    "subdivisions": [
-      "Summit County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Ohio",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Allen County",
@@ -2951,7 +2661,7 @@
   },
   {
     "region": "Oklahoma",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adair County",
       "Alfalfa County",
@@ -3035,15 +2745,7 @@
   },
   {
     "region": "Oregon",
-    "period": "Pedestrian (backpack) locations for June 24, 2026 - July 02, 2026",
-    "subdivisions": [
-      "Deschutes County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Oregon",
-    "period": "Pedestrian (backpack) locations for July 29, 2026 - August 15, 2026",
+    "period": "Pedestrian (backpack) locations for July 29, 2027 - August 15, 2027",
     "subdivisions": [
       "Multnomah County"
     ],
@@ -3051,7 +2753,7 @@
   },
   {
     "region": "Oregon",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Baker County",
       "Benton County",
@@ -3094,7 +2796,7 @@
   },
   {
     "region": "Pennsylvania",
-    "period": "Pedestrian (backpack) locations for April 22, 2026 - May 15, 2026",
+    "period": "Pedestrian (backpack) locations for April 22, 2027 - May 15, 2027",
     "subdivisions": [
       "Philadelphia County"
     ],
@@ -3102,15 +2804,7 @@
   },
   {
     "region": "Pennsylvania",
-    "period": "Pedestrian (backpack) locations for July 15, 2026 - July 30, 2026",
-    "subdivisions": [
-      "Erie County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Pennsylvania",
-    "period": "Pedestrian (backpack) locations for July 17, 2026 - July 30, 2026",
+    "period": "Pedestrian (backpack) locations for July 17, 2027 - July 30, 2027",
     "subdivisions": [
       "Allegheny County"
     ],
@@ -3118,15 +2812,7 @@
   },
   {
     "region": "Pennsylvania",
-    "period": "Transit (iPhone/iPad) locations for May 06, 2026 - May 26, 2026",
-    "subdivisions": [
-      "Philadelphia County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Pennsylvania",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Allegheny County",
@@ -3200,7 +2886,7 @@
   },
   {
     "region": "Rhode Island",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Bristol County",
       "Kent County",
@@ -3212,15 +2898,15 @@
   },
   {
     "region": "South Carolina",
-    "period": "Pedestrian (backpack) locations for April 16, 2026 - April 20, 2026",
+    "period": "Pedestrian (backpack) locations for April 16, 2027 - April 20, 2027",
     "subdivisions": [
-      "Richland County"
+      "Greenville County"
     ],
     "type": "backpack"
   },
   {
     "region": "South Carolina",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Abbeville County",
       "Aiken County",
@@ -3273,7 +2959,7 @@
   },
   {
     "region": "South Dakota",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Aurora County",
       "Beadle County",
@@ -3346,7 +3032,7 @@
   },
   {
     "region": "Tennessee",
-    "period": "Pedestrian (backpack) locations for August 12, 2026 - August 30, 2026",
+    "period": "Pedestrian (backpack) locations for August 12, 2027 - August 30, 2027",
     "subdivisions": [
       "Davidson County"
     ],
@@ -3354,15 +3040,7 @@
   },
   {
     "region": "Tennessee",
-    "period": "Pedestrian (backpack) locations for September 18, 2026 - September 30, 2026",
-    "subdivisions": [
-      "Hamilton County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Tennessee",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Anderson County",
       "Bedford County",
@@ -3464,7 +3142,7 @@
   },
   {
     "region": "Texas",
-    "period": "Pedestrian (backpack) locations for April 22, 2026 - May 13, 2026",
+    "period": "Pedestrian (backpack) locations for April 22, 2027 - May 13, 2027",
     "subdivisions": [
       "Harris County"
     ],
@@ -3472,47 +3150,16 @@
   },
   {
     "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 04, 2026 - May 10, 2026",
+    "period": "Pedestrian (backpack) locations for May 07, 2027 - May 29, 2027",
     "subdivisions": [
-      "Nueces County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 06, 2026 - May 07, 2026",
-    "subdivisions": [
-      "Cameron County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 07, 2026 - May 29, 2026",
-    "subdivisions": [
+      "Bexar County",
       "Dallas County"
     ],
     "type": "backpack"
   },
   {
     "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 08, 2026 - May 11, 2026",
-    "subdivisions": [
-      "Webb County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 12, 2026 - May 20, 2026",
-    "subdivisions": [
-      "Bexar County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 14, 2026 - May 20, 2026",
+    "period": "Pedestrian (backpack) locations for May 14, 2027 - May 20, 2027",
     "subdivisions": [
       "Travis County"
     ],
@@ -3520,47 +3167,7 @@
   },
   {
     "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 18, 2026 - May 25, 2026",
-    "subdivisions": [
-      "Brazos County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 20, 2026 - May 30, 2026",
-    "subdivisions": [
-      "Bell County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Pedestrian (backpack) locations for May 22, 2026 - May 30, 2026",
-    "subdivisions": [
-      "Lubbock County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Texas",
-    "period": "Transit (iPhone/iPad) locations for April 27, 2026 - May 07, 2026",
-    "subdivisions": [
-      "Dallas County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Texas",
-    "period": "Transit (iPhone/iPad) locations for May 01, 2026 - May 12, 2026",
-    "subdivisions": [
-      "Harris County"
-    ],
-    "type": "ipad"
-  },
-  {
-    "region": "Texas",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Anderson County",
       "Andrews County",
@@ -3821,7 +3428,7 @@
   },
   {
     "region": "Utah",
-    "period": "Pedestrian (backpack) locations for July 15, 2026 - July 30, 2026",
+    "period": "Pedestrian (backpack) locations for May 01, 2027 - May 29, 2027",
     "subdivisions": [
       "Salt Lake County"
     ],
@@ -3829,23 +3436,7 @@
   },
   {
     "region": "Utah",
-    "period": "Pedestrian (backpack) locations for July 17, 2026 - July 30, 2026",
-    "subdivisions": [
-      "Weber County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Utah",
-    "period": "Pedestrian (backpack) locations for July 21, 2026 - July 30, 2026",
-    "subdivisions": [
-      "Davis County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Utah",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Beaver County",
       "Box Elder County",
@@ -3881,7 +3472,15 @@
   },
   {
     "region": "Vermont",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Pedestrian (backpack) locations for July 01, 2027 - July 25, 2027",
+    "subdivisions": [
+      "Chittenden County"
+    ],
+    "type": "backpack"
+  },
+  {
+    "region": "Vermont",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Addison County",
       "Bennington County",
@@ -3902,15 +3501,15 @@
   },
   {
     "region": "Virginia",
-    "period": "Pedestrian (backpack) locations for April 29, 2026 - May 10, 2026",
+    "period": "Pedestrian (backpack) locations for April 29, 2027 - May 10, 2027",
     "subdivisions": [
-      "Newport News"
+      "Norfolk"
     ],
     "type": "backpack"
   },
   {
     "region": "Virginia",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Accomack County",
       "Albemarle County",
@@ -4050,41 +3649,9 @@
   },
   {
     "region": "Washington",
-    "period": "Pedestrian (backpack) locations for June 26, 2026 - July 24, 2026",
-    "subdivisions": [
-      "Pierce County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Washington",
-    "period": "Pedestrian (backpack) locations for July 31, 2026 - August 30, 2026",
-    "subdivisions": [
-      "Clark County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Washington",
-    "period": "Pedestrian (backpack) locations for September 04, 2026 - September 30, 2026",
+    "period": "Pedestrian (backpack) locations for August 04, 2027 - August 30, 2027",
     "subdivisions": [
       "King County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Washington",
-    "period": "Pedestrian (backpack) locations for September 22, 2026 - September 30, 2026",
-    "subdivisions": [
-      "Spokane County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Washington",
-    "period": "Pedestrian (backpack) locations for September 25, 2026 - September 30, 2026",
-    "subdivisions": [
-      "Benton County"
     ],
     "type": "backpack"
   },
@@ -4099,7 +3666,7 @@
   },
   {
     "region": "Washington",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Asotin County",
@@ -4145,7 +3712,7 @@
   },
   {
     "region": "West Virginia",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Barbour County",
       "Berkeley County",
@@ -4207,23 +3774,7 @@
   },
   {
     "region": "Wisconsin",
-    "period": "Pedestrian (backpack) locations for May 28, 2026 - June 10, 2026",
-    "subdivisions": [
-      "Outagamie County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Wisconsin",
-    "period": "Pedestrian (backpack) locations for June 01, 2026 - June 30, 2026",
-    "subdivisions": [
-      "Dane County"
-    ],
-    "type": "backpack"
-  },
-  {
-    "region": "Wisconsin",
-    "period": "Pedestrian (backpack) locations for June 03, 2026 - June 30, 2026",
+    "period": "Pedestrian (backpack) locations for June 03, 2027 - June 30, 2027",
     "subdivisions": [
       "Milwaukee County"
     ],
@@ -4231,7 +3782,7 @@
   },
   {
     "region": "Wisconsin",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Adams County",
       "Ashland County",
@@ -4310,7 +3861,7 @@
   },
   {
     "region": "Wyoming",
-    "period": "Vehicle locations for January 01, 2026 - December 31, 2026",
+    "period": "Vehicle locations for December 01, 2026 - December 31, 2027",
     "subdivisions": [
       "Albany County",
       "Big Horn County",
