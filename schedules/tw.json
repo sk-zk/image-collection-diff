@@ -1,1 +1,167 @@
-[]
+[
+  {
+    "region": "Chiayi City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Chiayi County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Hsinchu City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Hsinchu County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Kaohsiung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Nantou County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "New Taipei City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Taichung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Taipei City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Taoyuan City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "backpack"
+  },
+  {
+    "region": "Kaohsiung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "ipad"
+  },
+  {
+    "region": "New Taipei City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "ipad"
+  },
+  {
+    "region": "Taichung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "ipad"
+  },
+  {
+    "region": "Taipei City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "ipad"
+  },
+  {
+    "region": "Changhua County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Chiayi City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Chiayi County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Hsinchu City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Hsinchu County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Hualien County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Kaohsiung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Keelung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Miaoli County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Nantou County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "New Taipei City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Pingtung County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Taichung City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Tainan City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Taipei City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Taitung County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Taoyuan City",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Yilan County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  },
+  {
+    "region": "Yunlin County",
+    "period": "January 04, 2027 - July 30, 2027",
+    "type": "vehicle"
+  }
+]
